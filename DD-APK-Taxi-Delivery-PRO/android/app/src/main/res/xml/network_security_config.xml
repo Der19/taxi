@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <!-- ton domaine local -->
+        <domain includeSubdomains="true">192.168.1.166</domain>
+
+        <!-- certificat placé dans res/raw/mycert.cer -->
+        <trust-anchors>
+            <certificates src="@raw/cert" />
+        </trust-anchors>
+    </domain-config>
+</network-security-config>

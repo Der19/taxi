@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "527324754924",
+    "project_id": "madjindomobile24",
+    "storage_bucket": "madjindomobile24.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527324754924:android:b2663dc17a75e9a072c6c9",
+        "android_client_info": {
+          "package_name": "com.rezilux.ddDelivery_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBVBTVsgoWU7V8TPP6n4NXnC87WGgvULE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527324754924:android:bb9a2475068802ae72c6c9",
+        "android_client_info": {
+          "package_name": "com.example.madjindo_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBVBTVsgoWU7V8TPP6n4NXnC87WGgvULE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
